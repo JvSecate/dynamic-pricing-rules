@@ -1,5 +1,7 @@
 # Store Dynamic Pricing
 
+> **Retired.** This plugin is replaced by Promo Controller, which includes all its features (Marketing > Dynamic Pricing). Rules saved here are copied automatically on first use. Deactivate this plugin once Promo Controller is active: running both would apply discounts twice. No further updates.
+
 Custom WooCommerce dynamic pricing plugin for quantity discounts, product/category bulk rules, and buy X get Y offers.
 
 ## Features
